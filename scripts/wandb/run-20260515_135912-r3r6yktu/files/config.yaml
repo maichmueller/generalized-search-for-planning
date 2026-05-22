@@ -1,0 +1,64 @@
+_wandb:
+    value:
+        cli_version: 0.27.0
+        e:
+            uvxpphm1uhxlbofdv7w8gyi64txftygk:
+                args:
+                    - --data_path
+                    - ipc-demo
+                    - --problem
+                    - blocksworld
+                codePath: train.py
+                codePathLocal: scripts/train.py
+                cpu_count: 32
+                cpu_count_logical: 64
+                cudaVersion: "13.0"
+                disk:
+                    /:
+                        total: "93802151936"
+                        used: "70897573888"
+                email: wandb@yhesse.de
+                executable: /work/rleap1/yannik.hesse/.tmp/plangolin2/.venv/bin/python
+                gpu: NVIDIA L4
+                gpu_count: 2
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 7424
+                      memoryTotal: "24152899584"
+                      name: NVIDIA L4
+                      uuid: GPU-e7ae9636-8fe9-d6dd-64e9-be75d87d2f58
+                    - architecture: Ada
+                      cudaCores: 7424
+                      memoryTotal: "24152899584"
+                      name: NVIDIA L4
+                      uuid: GPU-e7260fdb-6e71-c502-c32b-423b5f479a3f
+                host: desk-02
+                memory:
+                    total: "134701813760"
+                os: Linux-6.8.0-90-generic-x86_64-with-glibc2.35
+                program: /work/rleap1/yannik.hesse/.tmp/plangolin2/scripts/train.py
+                python: CPython 3.12.12
+                root: /work/rleap1/yannik.hesse/.tmp/plangolin2/scripts
+                slurm:
+                    conf_server: mn-05
+                startedAt: "2026-05-15T11:59:12.123448Z"
+                writerId: uvxpphm1uhxlbofdv7w8gyi64txftygk
+        m: []
+        python_version: 3.12.12
+        t:
+            "1":
+                - 1
+                - 77
+                - 105
+                - 106
+            "2":
+                - 1
+                - 77
+                - 105
+                - 106
+            "3":
+                - 13
+            "4": 3.12.12
+            "5": 0.27.0
+            "12": 0.27.0
+            "13": linux-x86_64
